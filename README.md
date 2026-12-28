@@ -2,6 +2,24 @@
 
 Collection skills for TypeScript.
 
+## Quick start
+
+Run these commands from your project root.
+
+Install all skills from this repository:
+
+```shell
+npx skills add iwyfaf-ai-skills/typescript --skill '*'
+```
+
+Update this repository's skills in the current project and install newly published skills:
+
+```shell
+npx skills update --project --source iwyfaf-ai-skills/typescript --discover
+```
+
+Omit `--discover` to update only the skills you already installed.
+
 ## Skills
 
 ### [typescript](typescript)
