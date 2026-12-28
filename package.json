@@ -7,7 +7,7 @@
     "typescript": {
       "description": "Typescript API skills for enterprise-grade development.",
       "path": "./typescript/SKILL.md",
-      "version": "2026.4.22"
+      "version": "2026.12.28"
     },
     "typescript-tsdoc": {
       "description": "Typescript TSDOC instructions.",

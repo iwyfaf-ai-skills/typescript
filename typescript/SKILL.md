@@ -4,7 +4,7 @@ description: Освойте enterprise-разработку на TypeScript с �
 license: MIT
 metadata:
   author: iWatchYouFromAfar
-  version: "2026.4.22"
+  version: "2026.12.28"
   source: Generated from https://github.com/SpillwaveSolutions/mastering-typescript-skill/tree/main/mastering-typescript, Scripts at https://github.com/iwyfaf-ai-skills/vue-3
 ---
 
@@ -13,6 +13,30 @@ metadata:
 Создавайте enterprise-приложения с типобезопасностью на TypeScript 5.9+.
 
 > **Совместимость:** TypeScript 5.9+, Node.js 22 LTS, Vite 7, NestJS 11
+
+## Обязательный формат условий и циклов
+
+- Всегда заключай тело `if`, `else if`, `else`, `for`, `for…of`, `for…in`, `while` и `do…while` в фигурные скобки, даже для одного оператора.
+- Открывающую скобку ставь на строке условия или заголовка цикла. Тело начинай с новой строки, закрывающую скобку размещай на отдельной строке. Допускаются продолжения `} else if (...) {`, `} else {` и `} while (...);`.
+- Используй ранний выход, когда он уменьшает вложенность. Сохраняй многострочный блок и для `return`, `throw`, `break` и `continue`. Не сворачивай блок ради сокращения числа строк.
+
+Пример раннего выхода и пропуска элемента в цикле.
+
+```ts
+function printTitles(titles: readonly string[], enabled: boolean): void {
+  if (!enabled) {
+    return;
+  }
+
+  for (const title of titles) {
+    if (!title) {
+      continue;
+    }
+
+    console.log(title);
+  }
+}
+```
 
 ## Быстрый старт
 
